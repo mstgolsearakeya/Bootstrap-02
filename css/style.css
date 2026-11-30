@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+ol,ul{
+    list-style-type: none;
+
+}
+a{
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8px;
+}
+.navbar{
+    background-color: black !important;
+}
+button{
+    background-color: #FF5029 ;
+    border: none;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 12px;
+}
+button:hover{
+    background-color: transparent;
+    border: #FF5029;
+    color: #FF5029;
+    transition: all linear .3s;
+}
+.nav-item a{
+    color:#FFFFFF !important;
+    display: flex !important;
+    gap: 32px !important;
+}
+#bannerPart{
+    padding: 100px 100px; 
+   background-color: black !important; 
+}
+.one p{
+     display: flex; 
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 27px;
+}
